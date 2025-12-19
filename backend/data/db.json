@@ -1,0 +1,110 @@
+[
+    {
+        "create_at": "2025-12-19T09:11:58.593839",
+        "message": "Chào bạn! Voi con đây. Bạn khỏe không nào?",
+        "from": "bot",
+        "session": "243862020"
+    },
+    {
+        "create_at": "2025-12-19T09:11:48.097499",
+        "message": "chào bạn",
+        "from": "user",
+        "session": "243862020"
+    },
+    {
+        "create_at": "2025-12-19T09:09:25.481564",
+        "message": "Chào bé! Voi con rất vui được trò chuyện cùng bé! Bé muốn mình khám phá điều gì mới mẻ hôm nay nào?",
+        "from": "bot",
+        "session": "174747152"
+    },
+    {
+        "create_at": "2025-12-19T09:09:14.741882",
+        "message": "Xin chào",
+        "from": "user",
+        "session": "174747152"
+    },
+    {
+        "create_at": "2025-12-19T00:40:27.750824",
+        "message": "Chào Hiếu! Voi con đây!",
+        "from": "bot",
+        "session": "142473389"
+    },
+    {
+        "create_at": "2025-12-19T00:40:16.160862",
+        "message": "Xin chào",
+        "from": "user",
+        "session": "142473389"
+    },
+    {
+        "create_at": "2025-12-19T00:16:59.438437",
+        "message": "Tuyệt vời! Voi con sẽ kể thêm về lực hấp dẫn nhé. Đó là lực kéo mọi thứ xuống đất, giống như khi bé thả quả bóng ra, nó sẽ rơi 'bịch' xuống sàn nhà vậy đó.",
+        "from": "bot",
+        "session": "440779998"
+    },
+    {
+        "create_at": "2025-12-19T00:16:51.154678",
+        "message": "có nhắc lại thêm",
+        "from": "user",
+        "session": "440779998"
+    },
+    {
+        "create_at": "2025-12-19T00:16:35.496637",
+        "message": "Chào Hiếu! Voi con rất vui được ôn bài cùng bé. Chúng ta đã cùng khám phá lực ma sát, là lực làm cho đồ vật khó trượt đi đó con. Bé muốn Voi con nhắc lại lực nào khác không nè?",
+        "from": "bot",
+        "session": "440779998"
+    },
+    {
+        "create_at": "2025-12-19T00:16:26.722768",
+        "message": "Em muốn ôn lại về các lực đã học",
+        "from": "user",
+        "session": "440779998"
+    },
+    {
+        "create_at": "2025-12-19T00:16:00.239773",
+        "message": "Ồ, Hiếu muốn tìm hiểu thêm về các lực à? Có lực hấp dẫn đó con! Lực này kéo bé xuống đất, giúp bé đứng vững và khi bé thả đồ vật, nó rơi bụp xuống đất đó!",
+        "from": "bot",
+        "session": "141053863"
+    },
+    {
+        "create_at": "2025-12-19T00:15:53.195301",
+        "message": "Còn lực nào thú vị trong vật lý?",
+        "from": "user",
+        "session": "141053863"
+    },
+    {
+        "create_at": "2025-12-19T00:15:25.695490",
+        "message": "Chào Hiếu! Lực ma sát là một lực làm cho đồ vật khó trượt đi đó con. Giống như khi bé xoa hai bàn tay vào nhau, bé sẽ thấy hơi ấm ấm và khó trượt tay đi nhanh đúng không nào?",
+        "from": "bot",
+        "session": "141053863"
+    },
+    {
+        "create_at": "2025-12-19T00:15:16.472541",
+        "message": "Tôi muốn học về lực ma sát",
+        "from": "user",
+        "session": "141053863"
+    },
+    {
+        "create_at": "2025-12-19T00:15:05.341953",
+        "message": "Chào Hiếu! Voi con rất vui được làm quen với bé!",
+        "from": "bot",
+        "session": "141053863"
+    },
+    {
+        "create_at": "2025-12-19T00:14:58.238040",
+        "message": "Tôi tên là Hiếu",
+        "from": "user",
+        "session": "141053863"
+    },
+    {
+        "create_at": "2025-12-19T00:14:32.561904",
+        "message": "Chào bé yêu! Voi con đây!",
+        "from": "bot",
+        "session": "141053863"
+    },
+    {
+        "create_at": "2025-12-19T00:14:26.820964",
+        "message": "Xin chào",
+        "from": "user",
+        "session": "141053863"
+    }
+]
